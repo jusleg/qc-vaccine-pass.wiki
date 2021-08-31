@@ -8,7 +8,6 @@ This page contains a sample QR code, its corresponding SHC string and decrypted 
 
 ### Payload
 ```ruby
-
 {
   'header' => {
     'zip' => 'DEF',
@@ -53,16 +52,17 @@ This page contains a sample QR code, its corresponding SHC string and decrypted 
               }
             },
             { 'fullUrl' => 'resource:2',
-              'resource' =>
-              { 'resourceType' => 'Immunization',
+              'resource' => {
+                'resourceType' => 'Immunization',
                 'status' => 'completed',
-                'vaccineCode' =>
-                { 'coding' =>
-                  [{ 'system' => 'http://hl7.org/fhir/sid/cvx', 'code' => '207' }] },
+                'vaccineCode' => {
+                  'coding' => [{ 'system' => 'http://hl7.org/fhir/sid/cvx', 'code' => '207' }]
+                },
                 'patient' => { 'reference' => 'resource:0' },
                 'occurrenceDateTime' => '2021-01-29',
                 'performer' => [{ 'actor' => { 'display' => 'ABC General Hospital' } }],
-                'lotNumber' => '0000007' } }
+                'lotNumber' => '0000007'
+              } }
           ]
         }
       }
