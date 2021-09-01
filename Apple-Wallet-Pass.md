@@ -1,0 +1,1 @@
+See https://developer.apple.com/documentation/walletpasses/pass for information on `views/pass.json.erb`.
